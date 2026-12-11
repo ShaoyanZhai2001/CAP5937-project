@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/work/
+!/work/*.py
+!/work/*.yaml
+!/metadata/
+!/metadata/waymo_front_subset.json
